@@ -1,0 +1,82 @@
+cd .\Downloads\
+Expand-Archive ``
+  -Path $env:USERPROFILE\Downloads\flutter_windows_3.29.3-stable.zip ``
+  -Destination $env:USERPROFILE\develop\
+Expand-Archive ``
+  -Path $env:USERPROFILE\Downloads\flutter_windows_3.38.5-stable.zip ``
+  -Destination $env:USERPROFILE\develop\
+flutter --version
+dart --version
+flutter --version
+dart --version
+flutter --version
+flutter create blood_donor_app
+cd blood_donor_app
+flutter run
+cd blood_donor_app
+ll
+ls
+flutter run
+flutter run -d android
+flutter run -d emulator-5554
+cd blood_donor_app
+flutter run -d emulator-5554
+mv pubspec.yaml pubspec.yaml.backup
+mv lib/main.dart lib/main.dart.backup
+mkdir -p lib/models
+mkdir -p lib/services
+mkdir -p lib/screens
+cp ..\Dow
+cp ..\Downloads\pubspec_yaml.yaml pubspec.yaml
+cp ..\Downloads\main_dart.dart lib/main.dart
+cp ..\Downloads\user_model.dart lib/models/user_model.dart
+cp ..\Downloads\auth_service.dart lib/services/auth_service.dart
+cp ..\Downloads\db_service.dart lib/services/db_service.dart
+cp ..\Downloads\login_screen.dart lib/screens/login_screen.dart
+cp ..\Downloads\home_screen.dart lib/screens/home_screen.dart
+cp ..\Downloads\create_request_screen.dart lib/screens/create_request_screen.dart
+flutter pub get
+start ms-settings:developers
+flutter clean
+flutter pub get
+dart pub global activate flutterfire_cli
+$env:PATH += ";$env:USERPROFILE\AppData\Local\Pub\Cache\bin"
+flutterfire --version
+firebase login
+flutterfire configure
+firebase login
+cd .\blood_donor_app\
+flutterfire configure
+dart pub global activate flutterfire_cli
+flutterfire configure
+$env:PATH += ";$env:USERPROFILE\AppData\Local\Pub\Cache\bin"
+flutterfire --version
+flutterfire configure
+firebase login
+npm install -g firebase-tools
+curl -sL https://firebase.tools | bash
+curl -sL https://firebase.tools
+npm install -g firebase-tools
+cd .\blood_donor_app\
+flutter pub get
+dart pub global activate flutterfire_cli
+$env:PATH += ";$env:USERPROFILE\AppData\Local\Pub\Cache\bin"
+firebase login
+flutterfire configure
+cd android
+gradlew signingReport
+.\gradlew signingReport
+gradlew signingReport
+clear
+dir "C:\Program Files\Android\Android Studio\jbr"
+$env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"
+$env:PATH = "$env:JAVA_HOME\bin;$env:PATH"
+java -version
+.\gradlew signingReport
+mv ..\..\Downloads\google-services.json .\app\
+cd ..
+clear
+flutter run -d emulator-5554
+flutter build apk --release
+Get-Content (Get-PSReadlineOption).HistorySavePath
+(Get-PSReadlineOption).HistorySavePath
